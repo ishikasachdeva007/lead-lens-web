@@ -12,9 +12,9 @@ public source. For each one, it:
 
 It is built for firms that provide outsourced finance and research support.
 
-[![Lead Lens results page. Click to watch the 60-second demo.](media/results.png)](media/lead-lens-demo.mp4)
+![Lead Lens: 60-second demo](media/lead-lens-demo.gif)
 
-▶ **[Watch the 60-second demo](media/lead-lens-demo.mp4)**
+*60-second demo. It plays automatically.*
 
 ## The story
 
